@@ -25,11 +25,11 @@ Margin classes follow the following format:
 
 ### Size
 * `[location]-0` - assign zero margin
-* `[location]-xs` - assign extra small margin
-* `[location]-sm` - assign small margin
-* `[location]-md` - assign medium margin
-* `[location]-lg` - assign large margin
-* `[location]-xl` - assign extra large margin
+* `[location]-xs` - assign extra small margin (4px)
+* `[location]-sm` - assign small margin (8px)
+* `[location]-md` - assign medium margin (16px)
+* `[location]-lg` - assign large margin (32px)
+* `[location]-xl` - assign extra large margin (64px)
 
 ### Examples
 * `m-lg` - provides a large margin around all 4 sides of an element
