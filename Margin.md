@@ -1,4 +1,3 @@
-## Margin
 Margin is the amount of space added to the **outside** of an element. You can generally think of it as the space _between_ elements.
 
 Margins can be set to 6 different sizes, and margins on all 4 sides of an object can be set independently.
