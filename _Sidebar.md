@@ -5,3 +5,4 @@
 * [Vertical Align Full](https://github.com/pressden/emma/wiki/Vertical-Align-Full)
 * [Margin](https://github.com/pressden/emma/wiki/Margin)
 * [Padding](https://github.com/pressden/emma/wiki/Padding)
+* [Text Transformations](https://github.com/pressden/emma/wiki/Text-Transformations)
