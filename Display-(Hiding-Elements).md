@@ -1,4 +1,4 @@
-Our `display` utility classes exist to allow hiding of elements at various browser widths. The most common application of this will be hiding a large image or icon when on mobile.
+Our `display` utility classes exist to allow hiding of elements at various browser widths. The most common application of this will be hiding a large image or icon when on mobile, where it might otherwise look awkward or take up too much space.
 
 * `d-none` - hides element in all cases
 * `d-none-xl` - hides element when browser width is narrower than 1280px
