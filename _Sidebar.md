@@ -6,5 +6,5 @@
 * [Width](https://github.com/pressden/emma/wiki/Width)
 * [Margin](https://github.com/pressden/emma/wiki/Margin)
 * [Padding](https://github.com/pressden/emma/wiki/Padding)
-* [Borders[(https://github.com/pressden/emma/wiki/Borders)
+* [Borders](https://github.com/pressden/emma/wiki/Borders)
 * [Text Transformations](https://github.com/pressden/emma/wiki/Text-Transformations)
