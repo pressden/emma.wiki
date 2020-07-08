@@ -2,6 +2,6 @@ The Gutenberg editor is great, but it doesn't contain UI controls for quite a fe
 
 To use these custom classes, select the element to which you want to apply them and them to the `Additional CSS Classes` field in the block editor.
 
-[[img/additional-css-classes-field.jpg]]
+[[img/additional-css-classes-field.jpg|height=500px]]
 
 Multiple utility classes can be added, separated by spaces. It does not matter what order the classes are entered.
