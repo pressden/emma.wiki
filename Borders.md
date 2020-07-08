@@ -32,3 +32,10 @@ Color is assigned as a separate class, and is optional (borders will be black by
 * etc
 
 Color names can be found by selecting any element that allows for color selection, and mousing over one of the color swatches to view its name.
+
+[[img/color-selection.jpg|height=200px]]
+
+### Examples
+* `border b-md` - creates a 3px black border around all 4 sides of an element
+* `border by-lg b-primary` - creates a 5px border on the top and bottom of an element using the Primary color
+* `border bl-lg bb-md b-secondary-support` - creates a 5px border on the left and a 3px border on the bottom of an element using the Secondary Support color
