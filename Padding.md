@@ -1,4 +1,5 @@
 Padding is the amount of space added to the **inside** of an element. You can generally think of it as the space separating the interior edges of an element from items contained within that element.
+[[https://media.prod.mdn.mozit.cloud/attachments/2019/03/19/16558/29c6fe062e42a327fb549a081bc56632/box-model.png]]
 
 Padding can be set to 6 different sizes, and padding on all 4 sides of an object can be set independently.
 
