@@ -8,3 +8,5 @@
 * [Padding](https://github.com/pressden/emma/wiki/Padding)
 * [Borders](https://github.com/pressden/emma/wiki/Borders)
 * [Text Transformations](https://github.com/pressden/emma/wiki/Text-Transformations)
+
+### [Analytics Events](https://github.com/pressden/emma/wiki/Analytics-Events)
