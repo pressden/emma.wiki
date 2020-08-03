@@ -5,7 +5,7 @@ All links that start with `mailto:`
 
 **Google Analytics**
 * Category: `Contact`
-* Action: `Email Click`
+* Action: `Email Address Click`
 * Label: `[email address]`
 
 ### Phone Number Link Click
