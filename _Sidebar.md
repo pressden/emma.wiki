@@ -12,3 +12,4 @@
 * [Text Transformations](https://github.com/pressden/emma/wiki/Text-Transformations)
 * [Link Extend](https://github.com/pressden/emma/wiki/Link-Extend)
 * [Search Form Toggle](https://github.com/pressden/emma/wiki/Search-Form-Toggle)
+* [Mini Cart Toggle](https://github.com/pressden/emma/wiki/Mini-Cart-Toggle)
