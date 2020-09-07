@@ -10,3 +10,4 @@
 * [Padding](https://github.com/pressden/emma/wiki/Padding)
 * [Borders](https://github.com/pressden/emma/wiki/Borders)
 * [Text Transformations](https://github.com/pressden/emma/wiki/Text-Transformations)
+* [Link Extend](https://github.com/pressden/emma/wiki/Link-Extend)
