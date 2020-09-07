@@ -8,6 +8,7 @@
 * [Width](https://github.com/pressden/emma/wiki/Width)
 * [Margin](https://github.com/pressden/emma/wiki/Margin)
 * [Padding](https://github.com/pressden/emma/wiki/Padding)
+* [Column Gap](https://github.com/pressden/emma/wiki/Column-Gap)
 * [Borders](https://github.com/pressden/emma/wiki/Borders)
 * [Text Transformations](https://github.com/pressden/emma/wiki/Text-Transformations)
 * [Link Extend](https://github.com/pressden/emma/wiki/Link-Extend)
