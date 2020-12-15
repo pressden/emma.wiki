@@ -36,7 +36,7 @@ All links that start with `tel:`
 **Facebook Pixel**
 * Event Name: `Contact`
 * Content Category: `Form Submission`
-* Content Name: `[Form Title]`
+* Content Name: `[Form ID]`
 
 ### MailChimp Subscription
 Tests for normal form submissions (not AJAX ones) with the action submitting to a URL containing `list-manage` (which is the domain that MailChimp uses to process posted subscriptions). Embedding one of the MailChimp-generated normal sign-up forms (not their popup form) will trigger this event.
