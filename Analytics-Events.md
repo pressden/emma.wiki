@@ -31,7 +31,7 @@ All links that start with `tel:`
 **Google Analytics**
 * Category: `Contact`
 * Action: `Form Submission`
-* Label: `[Form Title]`
+* Label: `[Form ID]`
 
 **Facebook Pixel**
 * Event Name: `Contact`
