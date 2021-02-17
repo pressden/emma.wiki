@@ -19,12 +19,12 @@ All links that start with `tel:`
 **Google Analytics**
 * Category: `Contact`
 * Action: `Phone Number Click`
-* Label: `[phone number]`
+* Label: `[phone number]` (whatever is in the link after the `tel:`)
 
 **Facebook Pixel**
 * Event Name: `Contact`
 * Content Category: `Phone Number Click`
-* Content Name: `[phone number]`
+* Content Name: `[phone number]` (whatever is in the link after the `tel:`)
 
 ### NinjaForm Submission
 
