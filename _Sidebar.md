@@ -14,3 +14,6 @@
 * [Link Extend](https://github.com/pressden/emma/wiki/Link-Extend)
 * [Search Form Toggle](https://github.com/pressden/emma/wiki/Search-Form-Toggle)
 * [Mini Cart Toggle](https://github.com/pressden/emma/wiki/Mini-Cart-Toggle)
+
+### Testing Resources ###
+* [WooCommerce Notifications](https://github.com/pressden/emma/wiki/WooCommerce-Notifications)
